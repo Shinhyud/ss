@@ -677,5 +677,5 @@ setBgmUi();
 runBoot();
 }
 </script>
-</body>
+<script id="decl-unlock">(function(){function go(){var b=document.getElementById('decl'),d=document.getElementById('denied');if(!b)return;var nb=b.cloneNode(true);b.parentNode.replaceChild(nb,b);var st=document.createElement('style');st.textContent='.redact.open{background:transparent!important;color:#eaf6ff!important;user-select:text!important;transition:color .6s,background .6s;text-shadow:0 0 12px rgba(95,180,240,.6)} .denied.ok{color:#8fd3ff!important}';document.head.appendChild(st);nb.addEventListener('click',function(){var s=nb.closest('.secret');var r=s&&s.querySelector('.redact');if(d){d.textContent='ACCESS GRANTED · 기밀 해제';d.classList.add('on','ok');}nb.disabled=true;nb.textContent='해제 완료';setTimeout(function(){if(r)r.classList.add('open');},350);});}if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);})();</script></body>
 </html>
